@@ -32,41 +32,22 @@
 
 <br>
 
-## About Me
+I'm an AI and full-stack developer from Delhi NCR, India, the founder of [Arush Devs](https://arush-devs.vercel.app/), and a Computer Science student at KIET Deemed to be University. I build AI assistants that take actions safely, and web products that businesses put in front of their customers.
 
-<table>
-<tr>
-<td width="180"><b>👨‍💻 Role</b></td>
-<td>Full Stack Developer & AI Enthusiast · Founder, <a href="https://arush-devs.vercel.app/">Arush Devs</a></td>
-</tr>
+## Highlights
 
-<tr>
-<td><b>🎓 Education</b></td>
-<td>B.Tech, Computer Science</td>
-</tr>
+- **1st Runner-Up overall, JAI 2026.** 2nd prize from 1,200 registered teams at the Jaypee Agentic AI hackathon. [Case study](https://arushgportfolio.vercel.app/projects/cybersentinel) · [KIET's announcement](https://www.instagram.com/p/DfzPMsoJCKM/)
+- **AWS Certified Cloud Practitioner**, December 2026. [Verify on Credly](https://www.credly.com/badges/e743ea02-c82b-426b-b887-197e630e7962)
+- **Hackathon winner, Azeno BuildFest'25**, December 2025.
 
-<tr>
-<td><b>⚡ Focus</b></td>
-<td>React · TypeScript · Node.js · Machine Learning</td>
-</tr>
+## Projects
 
-<tr>
-<td><b>📚 Currently Learning</b></td>
-<td>Data Structures · System Design · Machine Learning</td>
-</tr>
-
-<tr>
-<td><b>🚀 Building</b></td>
-<td>AI-powered applications & full-stack products</td>
-</tr>
-
-<tr>
-<td><b>💡 Philosophy</b></td>
-<td><i>"Build real things. Ship them. Iterate."</i></td>
-</tr>
-</table>
-
-<br>
+| Project | What it does |
+| --- | --- |
+| [**CyberSentinel**](https://github.com/Arush-Developer/Nexai-JAI) | Five AI agents that detect network attacks and explain every decision. Built with Team NexAI for JAI 2026. |
+| [**AFTERIMAGE**](https://github.com/Arush-Developer/afterimage) | Incident forensics for AI agents. Records every tool call, enforces permissions and replays an attack to prove the fix works. |
+| [**MARK**](https://mark-commercial.vercel.app/) | A voice-first personal AI assistant for desktop, web, Android and Chrome. It asks before doing anything risky. |
+| [**HITA**](https://www.hitacare.in/) | A medical equipment rental and sales platform with an admin panel, built for a client. |
 
 ## Tech Stack
 
@@ -94,65 +75,6 @@
 
 </div>
 
-
 <br>
 
-## Featured Projects
-
-<table width="100%">
-<tr>
-
-<td width="50%" valign="top">
-
-### 🌐 IFG Website
-
-Full-stack website build — see the repository for the complete stack and implementation details.
-
-<br>
-
-<a href="https://github.com/Arush-Developer/IFG-Website">
-<img src="https://img.shields.io/badge/→_View_Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💼 Portfolio
-
-Personal developer portfolio built and deployed with a modern web stack.
-
-<br>
-
-<a href="https://github.com/Arush-Developer/Arush_Portfolio">
-<img src="https://img.shields.io/badge/→_Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://arushgportfolio.vercel.app/">
-<img src="https://img.shields.io/badge/→_Live_Site-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-## Currently Working On
-
-- 🤖 AI-powered applications
-- 🌐 Full-stack web apps with React / Next.js / Node.js
-- 📚 Data Structures & Algorithms
-- ⚙️ System Design fundamentals
-- 🚀 First open-source contributions
-
-<br>
-
-<div align="center">
-
-### *"Building software one commit at a time."*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9D4EDD,100:58A6FF&height=4&width=500"/>
-
-</div>
+More about me: [arushgportfolio.vercel.app/about](https://arushgportfolio.vercel.app/about) · [Instagram](https://www.instagram.com/arush_learner/)
