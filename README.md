@@ -16,6 +16,9 @@
 <a href="https://arushgportfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+<a href="https://arush-devs.vercel.app/">
+<img src="https://img.shields.io/badge/Arush%20Devs-2563EB?style=for-the-badge&logo=react&logoColor=white" alt="Arush Devs, website and software development studio"/>
+</a>
 <a href="mailto:arushg.official@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -34,7 +37,7 @@
 <table>
 <tr>
 <td width="180"><b>👨‍💻 Role</b></td>
-<td>Full Stack Developer & AI Enthusiast</td>
+<td>Full Stack Developer & AI Enthusiast · Founder, <a href="https://arush-devs.vercel.app/">Arush Devs</a></td>
 </tr>
 
 <tr>
