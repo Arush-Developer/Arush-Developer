@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:9D4EDD&height=4&width=500"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Computer+Science+Student;Turning+Ideas+Into+Products"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=AI+%26+Full-Stack+Developer;Founder,+Arush+Devs;1st+Runner-Up,+JAI+2026;AWS+Certified+Cloud+Practitioner"/>
 
 <br>
 
@@ -32,7 +32,7 @@
 
 <br>
 
-I'm an AI and full-stack developer from Delhi NCR, India, the founder of [Arush Devs](https://arush-devs.vercel.app/), and a Computer Science student at KIET Deemed to be University. I build AI assistants that take actions safely, and web products that businesses put in front of their customers.
+I'm an AI and full-stack developer from Delhi NCR, India, the founder of [Arush Devs](https://arush-devs.vercel.app/), and a Computer Science student at KIET Deemed to be University. In my first year at KIET, my team finished **1st Runner-Up out of 1,200 registered teams** at JAI 2026, the agentic AI hackathon at Jaypee, and won ₹2,00,000. I build AI assistants that take actions safely, and web products that businesses put in front of their customers.
 
 ## Highlights
 
